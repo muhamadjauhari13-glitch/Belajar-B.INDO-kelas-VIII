@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b57">
+  <meta name="description" content="Ruang Belajar Bahasa Indonesia kelas 8: materi, contoh soal, latihan, evaluasi, dan progres belajar.">
+  <title>Ruang Belajar Bahasa Indonesia — Kelas 8</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Ruang Belajar Bahasa Indonesia">
+      <span class="brand-mark">RB</span><span>Ruang Belajar <b>Bahasa Indonesia</b><small>Kelas VIII · Belajar mandiri</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi">☰</button>
+    <nav id="mainNav">
+      <a href="#beranda" class="active">Beranda</a><a href="#materi">Materi</a><a href="#contoh">Contoh soal</a><a href="#latihan">Latihan</a><a href="#progres">Progres</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-copy">
+        <span class="eyebrow">TEMAN BELAJAR KELAS 8</span>
+        <h1>Bahasa Indonesia,<br><em>lebih mudah dipahami.</em></h1>
+        <p>Pelajari konsep penting, lihat pembahasan bertahap, lalu uji pemahamanmu melalui latihan yang bisa diulang kapan saja.</p>
+        <div class="hero-actions"><a class="btn primary" href="#materi">Mulai belajar <span>→</span></a><a class="btn ghost" href="#latihan">Kerjakan latihan</a></div>
+        <div class="hero-note"><span class="dot"></span> Bisa digunakan offline setelah halaman dimuat · Progres tersimpan di perangkat</div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-card card-back"></div><div class="art-card card-front"><div class="book-icon">Aa</div><div class="art-line wide"></div><div class="art-line"></div><div class="art-line short"></div><div class="art-tag">Ayo bertumbuh!</div></div>
+        <span class="float-bubble bubble-one">✦</span><span class="float-bubble bubble-two">“</span>
+      </div>
+    </section>
+
+    <section class="stats-strip">
+      <div><strong>4</strong><span>Bab materi inti</span></div><div><strong>40</strong><span>Soal dalam bank soal</span></div><div><strong>4</strong><span>Pilihan jumlah soal</span></div><div><strong>∞</strong><span>Kesempatan mengulang</span></div>
+    </section>
+
+    <section class="section" id="materi">
+      <div class="section-heading"><div><span class="eyebrow">JELAJAHI MATERI</span><h2>Bekal belajar Bahasa Indonesia</h2><p>Materi ringkas dengan definisi, ciri, struktur, dan tips mengenali teks.</p></div><span class="section-index">01 / MATERI</span></div>
+      <div class="topic-grid" id="topicGrid"></div>
+      <div class="lesson-panel" id="lessonPanel" aria-live="polite"><div class="lesson-placeholder"><span class="placeholder-icon">✎</span><h3>Pilih materi untuk mulai membaca</h3><p>Setiap bab dilengkapi penjelasan dan poin penting.</p></div></div>
+    </section>
+
+    <section class="section example-section" id="contoh">
+      <div class="section-heading"><div><span class="eyebrow">BELAJAR DARI CONTOH</span><h2>Contoh soal & pembahasan</h2><p>Ikuti alur berpikirnya, bukan sekadar menghafal jawabannya.</p></div><span class="section-index">02 / CONTOH</span></div>
+      <div class="example-card">
+        <div class="example-label">CONTOH TERBAHAS · TEKS BERITA</div>
+        <h3>Bacalah kutipan berikut.</h3>
+        <blockquote>“Hujan deras yang mengguyur Kota Lestari sejak Senin malam menyebabkan sejumlah ruas jalan tergenang. Petugas BPBD mengimbau warga untuk menghindari kawasan bantaran sungai.”</blockquote>
+        <p class="question">Informasi utama kutipan berita tersebut adalah …</p>
+        <div class="example-options"><div><b>A</b> Warga diminta membersihkan sungai.</div><div class="correct-option"><b>B</b> Hujan deras menyebabkan genangan di sejumlah jalan. <span>Jawaban tepat</span></div><div><b>C</b> Petugas membangun jalan baru.</div><div><b>D</b> Kota Lestari mengalami kekeringan.</div></div>
+        <div class="steps"><h4>Bagaimana cara menentukannya?</h4><ol><li><b>Temukan topik:</b> kutipan membahas hujan deras di Kota Lestari.</li><li><b>Periksa dampak atau peristiwa:</b> sejumlah ruas jalan tergenang.</li><li><b>Cocokkan pilihan:</b> pilihan B merangkum peristiwa utama, sedangkan pilihan lain tidak sesuai isi.</li></ol><p class="answer-note">Jadi, jawaban yang benar adalah <b>B</b>. Informasi utama merangkum inti berita, bukan detail tambahan.</p></div>
+      </div>
+    </section>
+
+    <section class="section practice-section" id="latihan">
+      <div class="section-heading"><div><span class="eyebrow">UJI PEMAHAMAN</span><h2>Saatnya mencoba sendiri</h2><p>Setiap sesi mengacak urutan soal dan pilihan jawaban.</p></div><span class="section-index">03 / LATIHAN</span></div>
+      <div class="quiz-start" id="quizStart">
+        <div class="quiz-start-copy"><div class="quiz-icon">✦</div><h3>Siap mengasah kemampuan?</h3><p>Pilih jumlah soal. Soal diambil dari bank soal 40 nomor secara acak. Setelah selesai, kamu akan mendapat nilai dan pembahasan.</p></div>
+        <div class="quiz-controls"><label for="questionCount">Jumlah soal</label><select id="questionCount"><option value="10">10 soal</option><option value="20">20 soal</option><option value="30">30 soal</option><option value="40">40 soal</option></select><button class="btn primary full" id="startQuiz">Mulai evaluasi →</button><small>Waktu pengerjaan tidak dibatasi.</small></div>
+      </div>
+      <div class="quiz-area hidden" id="quizArea">
+        <div class="quiz-top"><span id="quizLabel">LATIHAN</span><span id="quizProgressText">Soal 1 dari 10</span></div>
+        <div class="progress-track"><span id="quizProgressBar"></span></div>
+        <div id="questionCard"></div>
+        <div class="quiz-nav"><button class="btn ghost" id="prevQuestion">← Sebelumnya</button><button class="btn primary" id="nextQuestion">Berikutnya →</button></div>
+      </div>
+      <div class="result-area hidden" id="resultArea"></div>
+    </section>
+
+    <section class="section progress-section" id="progres">
+      <div class="section-heading"><div><span class="eyebrow">PERJALANAN BELAJARMU</span><h2>Progres belajar</h2><p>Catatan evaluasi disimpan secara lokal pada browser/perangkat ini.</p></div><span class="section-index">04 / PROGRES</span></div>
+      <div class="progress-grid"><div class="progress-card"><span class="metric-label">Evaluasi selesai</span><strong id="totalAttempts">0</strong><span class="metric-foot">sesi latihan</span></div><div class="progress-card"><span class="metric-label">Nilai terbaik</span><strong id="bestScore">—</strong><span class="metric-foot">dari 100</span></div><div class="progress-card"><span class="metric-label">Rata-rata nilai</span><strong id="averageScore">—</strong><span class="metric-foot">seluruh sesi</span></div></div>
+      <div class="history-card"><div class="history-head"><h3>Riwayat evaluasi</h3><button class="text-button" id="clearProgress">Hapus riwayat</button></div><div id="historyList"><p class="empty-history">Belum ada evaluasi. Selesaikan latihan pertamamu untuk melihat progres.</p></div></div>
+      <p class="privacy-note">ℹ Data hanya tersimpan di penyimpanan lokal browser (localStorage), tidak dikirim ke server. Menghapus data browser dapat menghapus progres.</p>
+    </section>
+  </main>
+  <footer><div class="footer-brand">Ruang Belajar <b>Bahasa Indonesia</b></div><p>Belajar sedikit demi sedikit, berkembang setiap hari.</p><span>Materi pendamping Bahasa Indonesia · Kelas VIII</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
